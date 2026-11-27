@@ -1,0 +1,11 @@
+column_name,data_type,sample_value_1,nullable,description
+date,Date,2024-01-01,No,Date on which the sales record was recorded.
+region,Text,Central,No,Geographic sales region associated with the record.
+sales_rep,Text,REP11,No,Anonymized sales representative identifier responsible for the record.
+product_id,Text,P036,No,Unique product identifier associated with the record.
+category,Text,FMCG,No,Product category associated with the product.
+units_sold,Whole number,9,No,Number of units sold in the record.
+unit_price,Decimal number,11117.16,No,"Selling price per unit, in the dataset currency."
+revenue,Decimal number,100054.44,No,Total revenue for the record; equals units_sold multiplied by unit_price in the supplied data.
+target,Decimal number,93720.49,No,Sales target amount associated with the record; aggregate this field for target comparisons.
+discount_pct,Decimal number,15.9,No,Discount percentage recorded for the transaction/record.
