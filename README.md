@@ -2,6 +2,13 @@
 
 A Power BI dashboard for analyzing sales performance, revenue,
 targets, regions, products, and sales representatives.
+## Dashboard Preview
+
+<img width="1146" height="635" alt="image" src="https://github.com/user-attachments/assets/182bba56-9bac-4124-b10c-550e5f7255b9" />
+
+
+
+
 
 ## Features
 - Revenue vs Target Analysis
